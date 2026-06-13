@@ -1,1 +1,537 @@
-Tes
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>untuk bidadariku, Rizkya Yusriyati 💗</title>
+  <!-- Google Fonts untuk nuansa modern & elegan -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <!-- Font Awesome 6 (free icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: linear-gradient(145deg, #ffe6f0 0%, #ffc0d0 100%);
+      font-family: 'Inter', sans-serif;
+      color: #5e2a3e;
+      scroll-behavior: smooth;
+      line-height: 1.5;
+      padding: 2rem 1rem;
+    }
+
+    /* wadah utama seperti kartu besar */
+    .love-card {
+      max-width: 880px;
+      margin: 0 auto;
+      background: rgba(255, 250, 252, 0.95);
+      backdrop-filter: blur(2px);
+      border-radius: 56px;
+      box-shadow: 0 30px 50px rgba(210, 70, 120, 0.25), 0 10px 20px rgba(0, 0, 0, 0.05);
+      overflow: hidden;
+      transition: all 0.3s ease;
+    }
+
+    /* header dengan elemen hati dan dekorasi */
+    .hero {
+      background: #ffb7c5;
+      background-image: radial-gradient(circle at 10% 20%, rgba(255, 220, 230, 0.7) 2%, transparent 2.5%),
+                        radial-gradient(circle at 80% 70%, rgba(255, 245, 245, 0.8) 1.5%, transparent 2%);
+      background-size: 45px 45px, 35px 35px;
+      padding: 2.5rem 2rem 2rem 2rem;
+      text-align: center;
+      border-bottom: 3px solid #ff8da1;
+    }
+
+    .hero-icon {
+      font-size: 4.5rem;
+      color: #ffecf0;
+      text-shadow: 0 6px 14px #c94f6e;
+      animation: floatHeart 2s ease-in-out infinite;
+    }
+
+    @keyframes floatHeart {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0px); }
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+      color: #9f3e5c;
+      background: rgba(255, 245, 248, 0.7);
+      display: inline-block;
+      padding: 0.3rem 1.4rem;
+      border-radius: 60px;
+      backdrop-filter: blur(4px);
+      margin-top: 0.75rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+
+    .hero p {
+      margin-top: 1rem;
+      font-weight: 500;
+      color: #a13e5b;
+      font-size: 1rem;
+      background: rgba(255,240,245,0.6);
+      display: inline-block;
+      padding: 0.4rem 1.2rem;
+      border-radius: 100px;
+    }
+
+    /* konten utama surat cinta */
+    .letter-content {
+      padding: 2.5rem 2rem 2rem 2rem;
+    }
+
+    .greeting {
+      font-size: 1.6rem;
+      font-weight: 600;
+      color: #c94f6e;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 1.8rem;
+      border-left: 6px solid #ff99b4;
+      padding-left: 20px;
+    }
+
+    .greeting i {
+      font-size: 2rem;
+      color: #ff80a5;
+    }
+
+    .story-text {
+      font-size: 1.07rem;
+      font-weight: 400;
+      color: #3a2a32;
+      line-height: 1.7;
+      margin-bottom: 2rem;
+    }
+
+    .story-text p {
+      margin-bottom: 1.3rem;
+    }
+
+    .highlight {
+      background: #ffeef4;
+      padding: 0.1rem 0.3rem;
+      border-radius: 20px;
+      font-weight: 500;
+      color: #bc4e6e;
+      display: inline-block;
+    }
+
+    .guess-box {
+      background: #ffd9e4;
+      border-radius: 36px;
+      padding: 0.8rem 1.2rem;
+      margin: 1.5rem 0;
+      text-align: center;
+      font-weight: 600;
+      font-size: 1.2rem;
+      color: #ac4161;
+      box-shadow: 0 5px 12px rgba(190, 70, 100, 0.1);
+    }
+
+    .guess-box i {
+      margin: 0 8px;
+    }
+
+    .btn-tebak {
+      background: #ff9db6;
+      border: none;
+      padding: 0.5rem 1.2rem;
+      border-radius: 60px;
+      font-weight: 600;
+      color: white;
+      cursor: pointer;
+      transition: 0.2s;
+      margin-left: 10px;
+      font-family: inherit;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .btn-tebak:hover {
+      background: #e67e9b;
+      transform: scale(0.97);
+    }
+
+    .quote-pink {
+      font-style: italic;
+      background: #fff0f5;
+      padding: 1.2rem 1.6rem;
+      border-radius: 32px;
+      margin: 1.6rem 0;
+      font-size: 1rem;
+      border: 1px solid #ffbfcf;
+      color: #7c3f54;
+    }
+
+    .romantic-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin: 2rem 0 1.8rem;
+    }
+
+    .romantic-divider .line {
+      height: 2px;
+      background: linear-gradient(90deg, #ffb7c5, #ff7a9e, #ffb7c5);
+      width: 100px;
+    }
+
+    .big-question {
+      background: #ffecf1;
+      border-radius: 48px;
+      padding: 2rem 1.5rem;
+      text-align: center;
+      margin-top: 1.5rem;
+      box-shadow: 0 12px 28px rgba(190, 70, 100, 0.12);
+      border: 1px solid #ffb1c2;
+    }
+
+    .big-question h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.7rem;
+      color: #b14768;
+      margin-bottom: 1rem;
+    }
+
+    .big-question p {
+      font-size: 1.2rem;
+      font-weight: 500;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 28px;
+      flex-wrap: wrap;
+    }
+
+    .btn-yes, .btn-no {
+      border: none;
+      padding: 12px 32px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      border-radius: 60px;
+      cursor: pointer;
+      transition: 0.2s all;
+      font-family: 'Inter', sans-serif;
+      box-shadow: 0 5px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .btn-yes {
+      background: #f27d9c;
+      color: white;
+    }
+
+    .btn-yes:hover {
+      background: #dd5f82;
+      transform: scale(1.02);
+    }
+
+    .btn-no {
+      background: #ddbbcc;
+      color: #5e3e48;
+    }
+
+    .btn-no:hover {
+      background: #cfa1b6;
+    }
+
+    .response-message {
+      margin-top: 1.5rem;
+      font-size: 1rem;
+      font-weight: 500;
+      min-height: 60px;
+      color: #9b4763;
+    }
+
+    footer {
+      background: #ffe3ec;
+      text-align: center;
+      padding: 1.4rem;
+      font-size: 0.8rem;
+      color: #b26782;
+      border-top: 1px solid #ffc0d0;
+    }
+
+    @media (max-width: 600px) {
+      .love-card {
+        border-radius: 32px;
+      }
+      .letter-content {
+        padding: 1.5rem;
+      }
+      .hero h1 {
+        font-size: 1.5rem;
+      }
+      .greeting {
+        font-size: 1.3rem;
+      }
+    }
+
+    /* animasi hati kecil */
+    .floating-hearts {
+      position: fixed;
+      pointer-events: none;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+    }
+  </style>
+</head>
+<body>
+
+<div class="love-card">
+  <div class="hero">
+    <div class="hero-icon">
+      <i class="fas fa-heart"></i> <i class="fas fa-heartbeat"></i> <i class="fas fa-heart"></i>
+    </div>
+    <h1>💗 I LOVE U KIKI  💗</h1>
+    <p>— untuk bidadari yang mewarnai hariku —</p>
+  </div>
+
+  <div class="letter-content">
+    <div class="greeting">
+      <i class="fas fa-star-of-life"></i>
+      <span>haiii my bidadari <strong style="color:#c14b6c;">Rizkya Yusriyati</strong></span>
+    </div>
+
+    <div class="story-text">
+      <p>lucu jugaa yaa cerita kitaa inii kayak gaa espect bisa sampe diposisi ini, yang awalnya kita cuma orang asing yang udah ga saling kenal, tiba tiba kita dipertemukan lagii dimalam itu dan di hari ituu sama siapa... 🤍</p>
+      
+      <div class="guess-box">
+        <i class="fas fa-question-circle"></i> cobaa tebakkkk siapa yang mempertemukan kita? 
+        <button class="btn-tebak" id="tebakButton">💖 YAPPP, tunjukin! 💖</button>
+        <div id="revealJawaban" style="margin-top: 12px; font-weight: 500;"></div>
+      </div>
+
+      <p><span class="highlight"><i class="fas fa-horse"></i> si kuda lumping ituu</span> teman kita berdua! tau gaa, kehadiran kamu bikin warna baru buat akuu si anak liar inii hehehe, sejauh iniii udah banyak hal yang kita lewatin: dari obrolan obrolan kecil kitaa sampai hal hal yang udah kita laluin sama sama. Aku senang bisa denger cerita kamu, bisa cerita ke kamu, dan ada di hari hari kamuu 💕</p>
+
+      <div class="quote-pink">
+        <i class="fas fa-feather-alt"></i> “aku ngga mau janji yang berlebihan yang gaada ujungnya dan gaada kepastianny, udah saatnya akuu bilang inii sama kamuu aku mau hubungan yang lebih dari ini sama kamu, sama kaya dulu lagi, kita ngulang kisah ini lagi, bedanya kita sekarang ada di versi yang lebih dewasa, masih banyak hal hal yang belum kita berdua lewatin, masih banyak tantangan tantangan yang bisa kita lewatin bareng bareng berdua sama kamuu, jadi sayaang...”
+      </div>
+
+      <p style="font-weight: 500; font-size: 1.1rem; text-align: center; margin: 25px 0 10px;">✨💗 <i class="fas fa-infinity"></i>  untukmu yang pertama dalam segala hal  <i class="fas fa-infinity"></i> 💗✨</p>
+    </div>
+
+    <div class="romantic-divider">
+      <span class="line"></span>
+      <i class="fas fa-heart" style="color:#f27d9c;"></i>
+      <span class="line"></span>
+    </div>
+
+    <!-- Inti pertanyaan besar -->
+    <div class="big-question">
+      <h3><i class="fas fa-question-circle"></i> do you want to be my girlfriend again?</h3>
+      <p>my ex, my first experience... 💌</p>
+      <div class="buttons">
+        <button class="btn-yes" id="yesButton">💗 YES, I DO 💗</button>
+        <button class="btn-no" id="noButton">💔 No (pikir ulang?) 💔</button>
+      </div>
+      <div class="response-message" id="responseMsg"></div>
+    </div>
+  </div>
+  <footer>
+    <i class="fas fa-heart"></i> untuk Rizkya — warna pink adalah cerita kita <i class="fas fa-heart"></i>
+  </footer>
+</div>
+
+<div class="floating-hearts" id="floatingHearts"></div>
+
+<script>
+  // Elemen
+  const tebakBtn = document.getElementById('tebakButton');
+  const revealDiv = document.getElementById('revealJawaban');
+  const yesBtn = document.getElementById('yesButton');
+  const noBtn = document.getElementById('noButton');
+  const responseMsg = document.getElementById('responseMsg');
+
+  // Fungsi untuk menambahkan floating hearts (efek peningkatan romantisme)
+  function createFloatingHeart() {
+    const heart = document.createElement('i');
+    heart.classList.add('fas', 'fa-heart');
+    heart.style.position = 'fixed';
+    heart.style.bottom = '-20px';
+    heart.style.left = Math.random() * 100 + '%';
+    heart.style.color = `rgba(242, 125, 156, ${Math.random() * 0.5 + 0.3})`;
+    heart.style.fontSize = Math.random() * 24 + 14 + 'px';
+    heart.style.zIndex = '9999';
+    heart.style.opacity = '0.8';
+    heart.style.pointerEvents = 'none';
+    heart.style.transition = 'all 7s linear';
+    document.body.appendChild(heart);
+
+    let pos = 0;
+    const interval = setInterval(() => {
+      pos += 1.2;
+      heart.style.transform = `translateY(-${pos}px) rotate(${pos * 2}deg)`;
+      if (pos > window.innerHeight + 100) {
+        clearInterval(interval);
+        heart.remove();
+      }
+    }, 25);
+  }
+
+  // event untuk tombol tebak
+  tebakBtn.addEventListener('click', () => {
+    revealDiv.innerHTML = '<i class="fas fa-horse-head"></i> <strong style="color:#c94f6e;">YAPPP, tidak lain tidak bukan si kuda lumping ituu!! 🐴🎭</strong> teman kita berdua yang mempertemukan kembali. MasyaAllah takdir manis 💖';
+    // tambahkan efek hati berjatuhan
+    for(let i=0; i<12; i++) {
+      setTimeout(() => createFloatingHeart(), i * 100);
+    }
+  });
+
+  // Fungsi untuk efek ledakan hati (meriah)
+  function burstHearts(count = 20) {
+    for(let i=0; i<count; i++) {
+      setTimeout(() => createFloatingHeart(), i * 50);
+    }
+  }
+
+  // YES response
+  yesBtn.addEventListener('click', () => {
+    responseMsg.innerHTML = '💗💗💗 <strong>YES! SENANGNYOOO</strong> 💗💗💗<br> terima kasiii udah mau memulai lembar baru sama sama, sayang. kita jalani kisah dewasa ini sama sama, aku gaa sabar mewarnai hari harimu lagi😝😝 I Love You, Rizkya Yusriyati 🌸✨';
+    responseMsg.style.background = '#ffeef4';
+    responseMsg.style.padding = '1rem';
+    responseMsg.style.borderRadius = '40px';
+    responseMsg.style.border = '1px solid #ff9bb5';
+    burstHearts(28);
+    // sedikit sentuhan animasi tombol
+    yesBtn.style.transform = 'scale(0.98)';
+    setTimeout(() => { yesBtn.style.transform = 'scale(1)'; }, 200);
+  });
+
+  // NO dengan opsi "coba lagi" yang lucu
+  noBtn.addEventListener('click', () => {
+    responseMsg.innerHTML = '💔 Ups... Tapi aku ngga akan nyerah gampang gitu! 💔 <br> 🎀 Coba klik tombol pink di atas karena kita memang ditakdirkan berdua 🎀 <i class="fas fa-smile-wink"></i>';
+    responseMsg.style.background = "#ffe2eb";
+    responseMsg.style.padding = "1rem";
+    responseMsg.style.borderRadius = "40px";
+    responseMsg.style.border = "1px dashed #e67e9b";
+    burstHearts(10);
+    // efek goyang tombol no agar lucu
+    noBtn.style.animation = 'shake 0.4s ease-in-out';
+    setTimeout(() => { noBtn.style.animation = ''; }, 400);
+  });
+
+  // tambahan style animasi shake jika belum ada
+  const styleSheet = document.createElement("style");
+  styleSheet.textContent = `
+    @keyframes shake {
+      0% { transform: translateX(0); }
+      25% { transform: translateX(-6px); }
+      75% { transform: translateX(6px); }
+      100% { transform: translateX(0); }
+    }
+    .btn-yes, .btn-no {
+      transition: all 0.2s;
+    }
+    .love-card {
+      transition: box-shadow 0.4s;
+    }
+    .love-card:hover {
+      box-shadow: 0 35px 55px rgba(190, 70, 100, 0.35);
+    }
+  `;
+  document.head.appendChild(styleSheet);
+  
+  // efek awal: hati kecil pas loading biar manis
+  window.addEventListener('load', () => {
+    for(let i=0; i<8; i++) {
+      setTimeout(() => createFloatingHeart(), i * 200);
+    }
+    // jika ingin memunculkan tebakan samar-samar sudah pas
+  });
+  
+  // interaksi tambahan: ketika klik pada judul menambah hati
+  const heroDiv = document.querySelector('.hero');
+  heroDiv.addEventListener('click', (e) => {
+    if(e.target.tagName !== 'BUTTON') {
+      burstHearts(12);
+    }
+  });
+  
+  // sentuhan ekstra: efek particle pink pada tombol yes
+  function addRippleEffect(btn) {
+    btn.addEventListener('click', function(e) {
+      let rect = btn.getBoundingClientRect();
+      let ripple = document.createElement('span');
+      ripple.style.position = 'absolute';
+      ripple.style.backgroundColor = 'rgba(255,210,220,0.7)';
+      ripple.style.borderRadius = '50%';
+      ripple.style.width = '20px';
+      ripple.style.height = '20px';
+      ripple.style.left = (e.clientX - rect.left - 10) + 'px';
+      ripple.style.top = (e.clientY - rect.top - 10) + 'px';
+      ripple.style.pointerEvents = 'none';
+      ripple.style.transform = 'scale(0)';
+      ripple.style.transition = 'transform 0.4s ease-out, opacity 0.5s';
+      ripple.style.opacity = '0.8';
+      btn.style.position = 'relative';
+      btn.style.overflow = 'hidden';
+      btn.appendChild(ripple);
+      setTimeout(() => { ripple.style.transform = 'scale(10)'; ripple.style.opacity = '0'; }, 10);
+      setTimeout(() => ripple.remove(), 500);
+    });
+  }
+  addRippleEffect(yesBtn);
+  addRippleEffect(noBtn);
+  
+  // konfirmasi kedua untuk NO biar interaktif (tidak merusak cerita)
+  // tapi kita tambahkan pesan manis jika tombol no di klik berkali2
+  let noClickCount = 0;
+  noBtn.addEventListener('click', function() {
+    noClickCount++;
+    if(noClickCount >= 2) {
+      const extraMsg = document.createElement('div');
+      extraMsg.classList.add('response-message');
+      extraMsg.style.marginTop = '10px';
+      extraMsg.style.fontSize = '0.9rem';
+      extraMsg.innerHTML = '💗kamu tau kan, jawaban sesungguhnya adalah "IYA".. 💗aku akan menunggumu dengan bunga pink di tangan.';
+      if(!document.getElementById('extraHint')) {
+        extraMsg.id = 'extraHint';
+        responseMsg.after(extraMsg);
+        setTimeout(() => {
+          if(extraMsg) extraMsg.remove();
+        }, 5000);
+      }
+    }
+  });
+  
+  // efek hover memunculkan kata2 ekstra di tombol no (humoris)
+  noBtn.addEventListener('mouseenter', () => {
+    noBtn.setAttribute('data-original', noBtn.innerText);
+    noBtn.innerText = '💗 coba lagi dong 💗';
+  });
+  noBtn.addEventListener('mouseleave', () => {
+    noBtn.innerText = noBtn.getAttribute('data-original') || '💔 No (pikir ulang?) 💔';
+  });
+  
+  // efek latar menarik hati di konsol? bukan, untuk estetika kita tambahkan glow otomatis ke card 
+  const card = document.querySelector('.love-card');
+  setInterval(() => {
+    card.style.transition = 'box-shadow 0.3s';
+    card.style.boxShadow = '0 30px 50px rgba(210, 70, 120, 0.35), 0 8px 18px rgba(0,0,0,0.1)';
+    setTimeout(() => {
+      card.style.boxShadow = '0 30px 50px rgba(210, 70, 120, 0.25), 0 10px 20px rgba(0, 0, 0, 0.05)';
+    }, 800);
+  }, 3000);
+</script>
+</body>
+</html>
